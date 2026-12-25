@@ -2,8 +2,8 @@
 
 > **Demo only.** Example Bike Workshop is not a real business. Every finding on this page is made up to show the format of the report. It is not client work.
 
-**Business:** Example Bike Workshop (fictional, one location, customers visit)
-**Scope:** Google Business Profile, website and basic measurement
+- **Business:** Example Bike Workshop (fictional, one location, customers visit)
+- **Scope:** Google Business Profile, website and basic measurement
 
 ## 1. Summary for the owner
 
