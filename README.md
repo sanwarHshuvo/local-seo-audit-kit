@@ -2,7 +2,7 @@
 
 A clear way to find out why nearby customers cannot find, trust or contact a local business, and what to fix first.
 
-**Status:** version 1.1, December 2026. Ready to use. All sample data is made up.
+**Status:** version 1.1, December 2026. Ready to use. The worked examples use a fictional business.
 
 **[Download the Excel workbook](https://github.com/sanwarHshuvo/local-seo-audit-kit/raw/main/local-seo-audit-workbook.xlsx)**. It also opens in Google Sheets.
 
@@ -33,9 +33,9 @@ Local businesses are often sold a ranking promise when the real problem is simpl
 6. Write the report. Put the fixes that protect the profile and bring enquiries first.
 7. Repeat every failed and partial check after 30 days.
 
-## Limits
+## Scope
 
-- No audit can guarantee a ranking. Google says local results are mainly based on relevance, distance and popularity.
+- The checks follow what Google says drives local results: relevance, distance and popularity. No audit can guarantee a ranking.
 - The checklist covers Google Search and Maps. Other platforms have their own rules.
 - Google changes its rules. Confirm a rule in the official pages below before you act on it.
 
@@ -59,5 +59,5 @@ To decide what to do first, use the [Brand and Growth Clarity Kit](https://githu
 
 Free to use and adapt with credit under [CC BY 4.0](LICENSE). Suggested credit: "Local SEO Audit Kit" by Sanwar H Shuvo, https://github.com/sanwarHshuvo.
 
-By **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
+Designed by **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
 [Website](https://www.sanwarhshuvo.com/) · [LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)
