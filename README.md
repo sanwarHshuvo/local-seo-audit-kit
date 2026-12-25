@@ -2,7 +2,9 @@
 
 A clear way to find out why nearby customers cannot find, trust or contact a local business, and what to fix first.
 
-**Status:** version 1.0, December 2026. Ready to use. All sample data is made up.
+**Status:** version 1.1, December 2026. Ready to use. All sample data is made up.
+
+**[Download the Excel workbook](https://github.com/sanwarHshuvo/local-seo-audit-kit/raw/main/local-seo-audit-workbook.xlsx)**. It also opens in Google Sheets.
 
 ## The problem
 
@@ -12,6 +14,7 @@ Local businesses are often sold a ranking promise when the real problem is simpl
 
 | File | Use it to |
 | --- | --- |
+| [Excel workbook](https://github.com/sanwarHshuvo/local-seo-audit-kit/raw/main/local-seo-audit-workbook.xlsx) | Work through the checks in one place, with drop-down lists and an automatic summary |
 | [Audit checklist](checklist/local-seo-audit-checklist.csv) | Work through 24 checks, each with a test, a reason and a priority |
 | [Report template](templates/audit-report-template.md) | Turn the findings into a plain report and a 30-day plan |
 | [Structured data starter](templates/local-business-schema.json) | Give a developer a starting point for LocalBusiness data |
@@ -22,7 +25,7 @@ Local businesses are often sold a ranking promise when the real problem is simpl
 
 ## How to use it
 
-1. Click **Code**, then **Download ZIP**, and open the checklist in Excel or Google Sheets.
+1. Download the [Excel workbook](https://github.com/sanwarHshuvo/local-seo-audit-kit/raw/main/local-seo-audit-workbook.xlsx). For all files, click **Code**, then **Download ZIP**.
 2. Ask the owner which services and areas matter most to the business.
 3. Work through the profile, reviews, website, technical, presence and measurement checks.
 4. Mark each check Pass, Partial, Fail, Not tested or Not applicable. Never guess a result.
@@ -50,11 +53,11 @@ This kit is independent and is not affiliated with or endorsed by Google.
 
 ## Related
 
-To check whether enquiries are measured correctly, use the [GA4 and GTM Tracking Audit Kit](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit).
+To decide what to do first, use the [Brand and Growth Clarity Kit](https://github.com/sanwarHshuvo/brand-growth-clarity-kit). To check whether enquiries are measured correctly, use the [GA4 and GTM Tracking Audit Kit](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit).
 
 ## License and contact
 
-Free to use and adapt with credit under [CC BY 4.0](LICENSE).
+Free to use and adapt with credit under [CC BY 4.0](LICENSE). Suggested credit: "Local SEO Audit Kit" by Sanwar H Shuvo, https://github.com/sanwarHshuvo.
 
 By **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
 [Website](https://www.sanwarhshuvo.com/) · [LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)
