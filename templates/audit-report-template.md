@@ -1,10 +1,10 @@
 # Local SEO audit report
 
-**Business:** NAME
-**Location or service area:** PLACE
-**Website:** URL
-**Audit date:** DATE
-**Prepared by:** NAME
+- **Business:** NAME
+- **Location or service area:** PLACE
+- **Website:** URL
+- **Audit date:** DATE
+- **Prepared by:** NAME
 
 ## 1. Summary for the owner
 
