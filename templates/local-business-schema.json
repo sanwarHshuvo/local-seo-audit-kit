@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "REPLACE: real business name, no added keywords",
+  "url": "https://www.example.com/",
+  "telephone": "REPLACE: number with country code",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "REPLACE",
+    "addressLocality": "REPLACE",
+    "postalCode": "REPLACE",
+    "addressCountry": "REPLACE: two-letter country code"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ]
+}
