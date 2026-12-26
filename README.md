@@ -2,7 +2,7 @@
 
 A clear way to find out why nearby customers cannot find, trust or contact a local business, and what to fix first.
 
-**Status:** version 1.1, December 2026. Ready to use. The worked examples use a fictional business.
+**Status:** version 1.2, December 2026. Ready to use. The worked examples use a fictional business.
 
 **[Download the Excel workbook](https://github.com/sanwarHshuvo/local-seo-audit-kit/raw/main/local-seo-audit-workbook.xlsx)**. It also opens in Google Sheets.
 
@@ -17,7 +17,7 @@ Local businesses are often sold a ranking promise when the real problem is simpl
 | [Excel workbook](https://github.com/sanwarHshuvo/local-seo-audit-kit/raw/main/local-seo-audit-workbook.xlsx) | Work through the checks in one place, with drop-down lists and an automatic summary |
 | [Audit checklist](checklist/local-seo-audit-checklist.csv) | Work through 24 checks, each with a test, a reason and a priority |
 | [Report template](templates/audit-report-template.md) | Turn the findings into a plain report and a 30-day plan |
-| [Structured data starter](templates/local-business-schema.json) | Give a developer a starting point for LocalBusiness data |
+| [Structured data starter](templates/local-business-schema.json) | Give a developer a starting point. Replace LocalBusiness with the most specific type that fits, such as Restaurant or Dentist |
 | [Demo report](sample/demo-audit-report.md) | See what a finished audit looks like |
 | [Demo checklist](sample/demo-completed-checklist.csv) | See how results and evidence are recorded |
 
@@ -32,6 +32,21 @@ Local businesses are often sold a ranking promise when the real problem is simpl
 5. Record the starting number of calls, forms and direction requests.
 6. Write the report. Put the fixes that protect the profile and bring enquiries first.
 7. Repeat every failed and partial check after 30 days.
+
+## Use AI with this kit
+
+AI can turn a finished checklist into a first draft of the report. A person still runs every check and approves the draft. Remove customer details, account IDs and passwords before you paste anything into an AI tool.
+
+```text
+You are helping me write a local SEO audit report for a business owner.
+My completed checklist is below: ID, Check, Priority, Result and Evidence.
+1. Use only the results and evidence in the checklist. Do not invent findings or numbers.
+2. List the Fail and Partial results. Put the ones that risk the business profile or lose enquiries first.
+3. For each one, write the problem, its effect on customers and the fix, in plain English.
+4. Turn the first six fixes into a 30-day plan, week by week, each with a clear finish line.
+5. List every Not tested check and what is needed to test it.
+6. Do not promise a ranking or a position.
+```
 
 ## Scope
 
@@ -54,6 +69,10 @@ This kit is independent and is not affiliated with or endorsed by Google.
 ## Related
 
 To decide what to do first, use the [Brand and Growth Clarity Kit](https://github.com/sanwarHshuvo/brand-growth-clarity-kit). To check whether enquiries are measured correctly, use the [GA4 and GTM Tracking Audit Kit](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit).
+
+## Want it done for you?
+
+[Send a project brief](https://www.sanwarhshuvo.com/contact-us/) with your website link, your 90-day goal and what stands in the way. The finished work is a local SEO report with a 30-day plan.
 
 ## License and contact
 
